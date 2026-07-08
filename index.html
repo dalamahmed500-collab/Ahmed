@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>For Nada 💗</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main>
+    <section class="screen active" id="lockScreen">
+      <div class="card lock-card">
+        <div class="mini">Digital Gift</div>
+        <h1>For Nada Algharib 💗</h1>
+        <p class="sub">في هدية صغيرة مستنياكي… اكتبي الباسورد وافتحيها.</p>
+
+        <div class="gift-box" aria-hidden="true">
+          <div class="lid"></div>
+          <div class="box"></div>
+          <div class="ribbon-v"></div>
+          <div class="ribbon-h"></div>
+        </div>
+
+        <input id="password" inputmode="numeric" autocomplete="off" placeholder="Password" />
+        <button id="unlockBtn">افتحي الهدية 🎁</button>
+        <p class="hint">Hint: عيد ميلادك بطريقة مختصرة</p>
+        <p id="error"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="giftScreen">
+      <div class="hero">
+        <div class="badge">Unlocked 💌</div>
+        <h2>Nada, this is for you</h2>
+        <p>كل صورة هنا ليها ذكرى… وكل ذكرى معاكي أحلى.</p>
+        <button id="musicBtn">شغّلي الميوزك 🎵</button>
+        <p class="song-note">الأغنية: قرب كمان - تامر حسني</p>
+      </div>
+
+      <div class="letter card">
+        <h3>To my favorite person 💗</h3>
+        <p>
+          يا ندى، مش عارف أبدأ منين، بس حقيقي أنا مبسوط إنك موجودة في حياتي.
+          وجودك بيخلّي أي يوم أبسط وأحلى، وبيخلّي التفاصيل الصغيرة ليها معنى مختلف.
+        </p>
+        <p>
+          أنا ممتن لكل لحظة ضحكنا فيها، لكل صورة اتصورت، ولكل ذكرى اتبنت بينا.
+          يمكن الهدية دي بسيطة، بس معمولة مخصوص عشان تفتكري إنك غالية جدًا عندي،
+          وإن وجودك معايا حاجة أنا بقدرها من قلبي.
+        </p>
+        <p>
+          ربنا يخليكي ليا دايمًا، وتفضلي سبب في ضحكتي وراحتي.
+          بحب وجودك، وبحب كل حاجة حلوة بتبدأ بيكي. 💖
+        </p>
+        <div class="sig">— From me, to you</div>
+      </div>
+
+      <section class="memories">
+        <h3>Our Memories 📸</h3>
+        <div class="gallery">
+          <img src="assets/photo1.jpg" alt="Memory 1">
+          <img src="assets/photo2.jpg" alt="Memory 2">
+          <img src="assets/photo3.jpg" alt="Memory 3">
+          <img src="assets/photo4.jpg" alt="Memory 4">
+          <img src="assets/photo5.jpg" alt="Memory 5">
+          <img src="assets/photo6.jpg" alt="Memory 6">
+          <img src="assets/photo7.jpg" alt="Memory 7">
+          <img src="assets/photo8.jpg" alt="Memory 8">
+          <img src="assets/photo9.jpg" alt="Memory 9">
+          <img src="assets/photo10.jpg" alt="Memory 10">
+        </div>
+      </section>
+
+      <div class="final card">
+        <h3>One more thing…</h3>
+        <p>أنا سعيد إنك معايا، وسعيد بكل لحظة بينا. دي مش مجرد صور… دي ذكريات أنا بحبها جدًا.</p>
+        <div class="big-heart">♥</div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="audio" loop>
+    <!-- حط ملف الأغنية هنا باسم song.mp3 داخل فولدر assets لو معاك الملف -->
+    <source src="assets/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
